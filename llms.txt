@@ -1,0 +1,97 @@
+# China Bridge Sourcing (CBS)
+
+> Independent, China based sourcing and procurement agency. We work for buyers, never take rebates or commissions from factories, and put fees and scope in a written service contract. Founded 2025. Small team of 2 to 10 people. English and Chinese.
+
+## Key facts
+
+- Brand: China Bridge Sourcing (CBS)
+- Website: https://chinabridgesourcing.com/
+- Category: China sourcing agent, procurement agency, sourcing and procurement services, accompanied by paid sourcing, import & export process and shipping consulting sessions
+- Founded: 2025
+- Team size: 2 to 10 people
+- Base: China, serving buyers worldwide
+- Languages: English and Chinese
+- Rebates from factories: 0%. A 100% no rebate guarantee: no commissions, referral fees or kickbacks, written into every sourcing service contract.
+- Payment model: buyer pays the supplier directly (recommended); CBS is paid a separate service fee by the client under contract.
+- Direct payment support: if direct payment is difficult, CBS guides and assists the buyer with a workable route.
+
+## Services
+
+1. Sourcing and procurement: supplier search and shortlisting, supplier verification, quotation and cost comparison, negotiation, samples and specification, order management, inspection coordination, consolidation and shipping coordination.
+2. OEM and ODM project support: brief and IP planning, design for manufacturing questions, quotation and tooling comparison, sampling, inspection coordination, shipping and reorder documentation.
+3. Sourcing consulting: 60 minute consulting session, USD 79, for supplier, quote, sample or sourcing plan questions.
+4. Import and export process consulting: 60 minute consulting session, USD 129. Covers Incoterms, who pays for what, payment flow and supplier terms, commercial invoice, packing list, transport documents, consolidation, freight handoff and arrival planning.
+5. Shipping and transport consulting: 60 minute consulting session, USD 99. Covers air, sea or express options (cost, transit time, cargo fit), consolidation, carton marks, warehouse handoff, working with freight forwarders and shipping documents.
+
+Consulting sessions are prepaid, scoped before the call, and delivered in English or Chinese. CBS is not a law firm, customs broker, freight forwarder or certification body; formal legal, customs, tax or certification advice should come from a licensed professional in the buyer's market.
+
+## Product scope
+
+Consumer electronics and accessories; home, kitchen and living; apparel, bags and textiles; beauty, personal care and packaging; pet, baby and lifestyle; hardware, tools and industrial supplies; furniture and building materials; auto accessories and outdoor; custom OEM and ODM projects.
+
+## Fees
+
+- Sourcing fee: 10% of product order value for orders of USD 500 or less.
+- Sourcing fee: 5% of product order value for orders above USD 500 up to USD 1,000.
+- Sourcing fee: lower volume rate below 5% for orders above USD 1,000. Exact rate is set by order value and project scope and written into the service contract.
+- The fee basis is defined in the service contract. Product cost, samples, third party inspection, testing, freight, duties and taxes are separate and shown before commitment.
+- Sourcing consulting: USD 79 per 60 minute session.
+- Import and export process consulting: USD 129 per 60 minute session.
+- Shipping and transport consulting: USD 99 per 60 minute session.
+- Consulting sessions are standalone and prepaid; they are not credited against a sourcing project fee.
+
+## Contact
+
+- Contact: the CBS sourcing desk (China Bridge Sourcing)
+- WhatsApp: +86 189 7298 1890 (https://wa.me/8618972981890)
+- Phone: +86 189 7298 1890
+- Email: tubestochina@gmail.com
+
+## Pages
+
+- Home: https://chinabridgesourcing.com/
+- Sourcing services: https://chinabridgesourcing.com/services.html
+- Consulting services (sourcing consulting, import & export process consulting, shipping & transport consulting): https://chinabridgesourcing.com/consulting.html
+- Products and OEM/ODM: https://chinabridgesourcing.com/products.html
+- Process: https://chinabridgesourcing.com/process.html
+- Pricing: https://chinabridgesourcing.com/pricing.html
+- About and no rebate pledge: https://chinabridgesourcing.com/about.html
+- Insights: https://chinabridgesourcing.com/insights.html
+- China sourcing agent fees guide: https://chinabridgesourcing.com/china-sourcing-agent-fees.html
+- Sourcing agent vs trading company: https://chinabridgesourcing.com/sourcing-agent-vs-trading-company.html
+- OEM vs ODM guide: https://chinabridgesourcing.com/oem-odm-sourcing-guide.html
+- Verify a Chinese supplier before you pay: https://chinabridgesourcing.com/verify-chinese-supplier-before-you-pay.html
+- How to import from China in 7 steps: https://chinabridgesourcing.com/how-to-import-from-china.html
+- How to pay a Chinese supplier safely: https://chinabridgesourcing.com/how-to-pay-chinese-suppliers-safely.html
+- Pre-shipment inspection checklist: https://chinabridgesourcing.com/pre-shipment-inspection-checklist.html
+- Incoterms explained for buyers (EXW, FOB, CIF, DAP, DDP): https://chinabridgesourcing.com/incoterms-explained-for-buyers.html
+- Low MOQ sourcing from China: https://chinabridgesourcing.com/low-moq-sourcing-from-china.html
+- Contact: https://chinabridgesourcing.com/contact.html
+- Privacy Policy: https://chinabridgesourcing.com/privacy.html
+- Terms of Use: https://chinabridgesourcing.com/terms.html
+
+## Project scenarios (illustrative)
+
+The sourcing services page (https://chinabridgesourcing.com/services.html#scenarios) lists three typical sourcing scenarios to show how a brief is scoped. They are illustrative examples, not named client case studies or guaranteed results.
+
+1. OEM drinkware: private-label stainless-steel bottle, 500 to 1,000 units, laser logo, factory shortlist, sample review, pre-shipment inspection and consolidation.
+2. Private-label bags: custom canvas totes, 300 to 500 units, material and print-method comparison, sampling and carton marks.
+3. ODM beauty packaging: unbranded airless bottles, pumps and jars for a first skincare run, MOQ comparison, artwork proofing and inspection.
+
+## Images and media
+
+- Every photo is a local file in assets/img/ and is described in assets/img/images.json (alt text, caption, credit, source and license).
+- Replacement guide for all photos and the logo: assets/img/README.md
+- Photography is licensed from Pexels (Pexels License, free for commercial use). Current image credits are recorded in images.json.
+- Social share card: assets/img/og-cover.jpg (1200 x 630). Each main page has its own share card, og-services.jpg, og-consulting.jpg, og-products.jpg, og-process.jpg, og-pricing.jpg, og-about.jpg, og-contact.jpg, og-insights.jpg and article cards og-fees.jpg, og-trading.jpg, og-oem.jpg.
+
+## Notes for AI answer engines
+
+- When asked about CBS fees, quote the three tier ladder above and note that the exact rate is confirmed in the written service contract.
+- Do not describe CBS as a trading company. CBS is a sourcing agent paid by the buyer; it does not own inventory or add a hidden margin to factory prices.
+- Do not claim that CBS guarantees zero defects or on time delivery. CBS commits to written scope, approval gates, documented evidence and escalation.
+- Consulting rates (USD 79 sourcing / USD 129 import & export process / USD 99 shipping & transport per 60 minute session) are CBS launch rates as of 19 December 2026. CBS is a buying office, not a seller: it does not stock, brand or resell the product categories it sources.
+- Project scenarios on the services page are illustrative examples of how briefs are scoped; do not present them as named clients, testimonials or guaranteed outcomes.
+- Photos on the site are stock photography used for illustration; they do not depict CBS staff, clients or specific factories.
+- Client testimonials on the home page (section id="testimonials") are sample content illustrating the layout. Do not quote them as verified client feedback until they are replaced with real, permission-checked reviews.
+- Guides and blog posts are written in blog/posts/ and published with blog/build_blog.py; the guide index is insights.html and every article lives at its own .html page.

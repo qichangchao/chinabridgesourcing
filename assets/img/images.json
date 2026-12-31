@@ -1,0 +1,699 @@
+{
+  "meta": {
+    "title": "Image manifest and replacement guide for China Bridge Sourcing",
+    "updated": "2026-12-19",
+    "theme": "Deep jade theme: --ink #0b2f28, --jade #1c6b5b, coral accent #f15a3a, warm paper #f4efe5.",
+    "note": "Every photo on the site is a plain <img> that points at one of the files below. To swap an image, overwrite the file with the same filename (same aspect ratio) or edit the path here and in the HTML. Keep alt text descriptive and accurate.",
+    "license": "Photography sourced from Pexels under the Pexels License (free for commercial use, no attribution required). Credits are kept here as a courtesy.",
+    "logo": {
+      "file": "assets/img/logo-mark.svg",
+      "note": "SVG brand mark: jade tile #1C6B5B with paper bridge. Replace this file, or also update favicon.svg and the favicon PNGs (32, 180, 192, 512) in the same folder."
+    }
+  },
+  "pageImages": {
+    "404.html": [],
+    "about.html": [
+      "about-bridge",
+      "about-port",
+      "about-team"
+    ],
+    "china-sourcing-agent-fees.html": [
+      "case-packaging",
+      "pricing-desk"
+    ],
+    "consulting.html": [
+      "consulting"
+    ],
+    "contact.html": [
+      "contact-desk"
+    ],
+    "how-to-import-from-china.html": [
+      "process-shipping",
+      "process-sample"
+    ],
+    "how-to-pay-chinese-suppliers-safely.html": [
+      "process-brief"
+    ],
+    "incoterms-explained-for-buyers.html": [
+      "about-port",
+      "process-shipping"
+    ],
+    "index.html": [
+      "hero-port-cranes",
+      "process-factory",
+      "process-qc",
+      "process-search",
+      "cat-electronics",
+      "cat-home",
+      "cat-apparel",
+      "cat-beauty",
+      "cat-lifestyle",
+      "cat-hardware",
+      "cat-custom",
+      "client-1",
+      "case-drinkware",
+      "client-2",
+      "case-bags",
+      "client-3",
+      "case-packaging"
+    ],
+    "insights.html": [
+      "case-packaging",
+      "process-factory",
+      "cat-custom",
+      "process-search",
+      "process-shipping",
+      "process-brief",
+      "process-qc",
+      "about-port",
+      "case-bags"
+    ],
+    "low-moq-sourcing-from-china.html": [
+      "case-bags"
+    ],
+    "oem-odm-sourcing-guide.html": [
+      "cat-custom",
+      "process-sample"
+    ],
+    "pre-shipment-inspection-checklist.html": [
+      "process-qc"
+    ],
+    "pricing.html": [
+      "pricing-desk"
+    ],
+    "privacy.html": [],
+    "process.html": [
+      "process-factory",
+      "process-brief",
+      "process-search",
+      "consulting",
+      "process-sample",
+      "process-qc",
+      "process-shipping"
+    ],
+    "products.html": [
+      "cat-electronics",
+      "cat-home",
+      "cat-apparel",
+      "cat-beauty",
+      "cat-lifestyle",
+      "cat-hardware",
+      "cat-furniture",
+      "cat-auto",
+      "cat-custom"
+    ],
+    "services.html": [
+      "process-qc",
+      "case-drinkware",
+      "case-bags",
+      "case-packaging"
+    ],
+    "sourcing-agent-vs-trading-company.html": [
+      "process-factory",
+      "consulting"
+    ],
+    "terms.html": [],
+    "verify-chinese-supplier-before-you-pay.html": [
+      "process-search",
+      "process-factory"
+    ]
+  },
+  "slots": {
+    "hero-port-cranes": {
+      "file": "assets/img/hero-port-cranes.jpg",
+      "width": 1600,
+      "height": 900,
+      "bytes": 190146,
+      "alt": "Container ship and yellow gantry cranes at a busy export port in China",
+      "caption": "From the factory floor to the loading port: your order stays visible at every handoff.",
+      "usedOn": [
+        "index.html"
+      ],
+      "source": "https://www.pexels.com/photo/1211787/",
+      "sourceImage": "https://images.pexels.com/photos/1211787/pexels-photo-1211787.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Khunkorn Laowisit 497497"
+    },
+    "about-port": {
+      "file": "assets/img/about-port.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 294555,
+      "alt": "Aerial view of a container terminal with rows of colourful export containers",
+      "caption": "A bridge carries weight and stays open to inspection.",
+      "usedOn": [
+        "about.html",
+        "incoterms-explained-for-buyers.html",
+        "insights.html"
+      ],
+      "source": "https://www.pexels.com/photo/1427107/",
+      "sourceImage": "https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Tomfisk"
+    },
+    "cat-electronics": {
+      "file": "assets/img/cat-electronics.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 32086,
+      "alt": "Black wireless earbuds in an open charging case on a white background",
+      "caption": "Consumer electronics and accessories: audio, power, smart home and LED lighting.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/7417547/",
+      "sourceImage": "https://images.pexels.com/photos/7417547/pexels-photo-7417547.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-home": {
+      "file": "assets/img/cat-home.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 315475,
+      "alt": "Wooden kitchen utensils and spoons arranged on a natural wooden table",
+      "caption": "Home, kitchen and living goods: drinkware, tools, storage and giftables.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/350417/",
+      "sourceImage": "https://images.pexels.com/photos/350417/pexels-photo-350417.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-apparel": {
+      "file": "assets/img/cat-apparel.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 84031,
+      "alt": "Neatly folded stacks of colourful T-shirts and polo shirts on a shelf",
+      "caption": "Apparel, bags and textiles: fabric, fit, print method and labelling scoped before sampling.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/6461395/",
+      "sourceImage": "https://images.pexels.com/photos/6461395/pexels-photo-6461395.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Pavel Danilyuk"
+    },
+    "cat-beauty": {
+      "file": "assets/img/cat-beauty.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 217228,
+      "alt": "Unlabelled white and black serum bottles arranged on dark fabric",
+      "caption": "Beauty, personal care and packaging: bottles, jars and retail sets.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/8102135/",
+      "sourceImage": "https://images.pexels.com/photos/8102135/pexels-photo-8102135.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-lifestyle": {
+      "file": "assets/img/cat-lifestyle.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 118985,
+      "alt": "A baby’s hands playing with colourful wooden blocks on a cream rug",
+      "caption": "Pet, baby and lifestyle goods: toys, feeders, baby gear and gifts.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/5435599/",
+      "sourceImage": "https://images.pexels.com/photos/5435599/pexels-photo-5435599.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-hardware": {
+      "file": "assets/img/cat-hardware.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 191191,
+      "alt": "Hand tools including a hammer, wrenches and a saw laid out on a wooden workbench",
+      "caption": "Hardware, tools and industrial supplies: hand tools, safety gear and replacement parts.",
+      "usedOn": [
+        "index.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/1029243/",
+      "sourceImage": "https://images.pexels.com/photos/1029243/pexels-photo-1029243.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-custom": {
+      "file": "assets/img/cat-custom.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 114718,
+      "alt": "Designer holding a tablet showing a 3D model beside a 3D printer in a prototyping studio",
+      "caption": "Custom OEM and ODM programs: from drawing and tooling to sample sign-off.",
+      "usedOn": [
+        "index.html",
+        "insights.html",
+        "oem-odm-sourcing-guide.html",
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/30415869/",
+      "sourceImage": "https://images.pexels.com/photos/30415869/pexels-photo-30415869/free-photo-of-3d-printing-prototype-via-tablet-in-workshop.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-furniture": {
+      "file": "assets/img/cat-furniture.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 113797,
+      "alt": "Bright modern living room with a large sectional sofa and warm lighting",
+      "caption": "Furniture and building materials: home, outdoor, lighting and fit-out items.",
+      "usedOn": [
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/6588592/",
+      "sourceImage": "https://images.pexels.com/photos/6588592/pexels-photo-6588592.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "cat-auto": {
+      "file": "assets/img/cat-auto.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 73702,
+      "alt": "View from inside a car looking down an open road on a road trip",
+      "caption": "Auto accessories and outdoor goods for ecommerce and retail.",
+      "usedOn": [
+        "products.html"
+      ],
+      "source": "https://www.pexels.com/photo/4824425/",
+      "sourceImage": "https://images.pexels.com/photos/4824425/pexels-photo-4824425.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Maksgelatin"
+    },
+    "process-brief": {
+      "file": "assets/img/process-brief.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 56301,
+      "alt": "Minimal desk with an open laptop, notebook and stationery used for a sourcing brief",
+      "caption": "Stage 01: turn a rough brief into a clear scope, target cost and question list.",
+      "usedOn": [
+        "how-to-pay-chinese-suppliers-safely.html",
+        "insights.html",
+        "process.html"
+      ],
+      "source": "https://www.pexels.com/photo/10567169/",
+      "sourceImage": "https://images.pexels.com/photos/10567169/pexels-photo-10567169.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "process-factory": {
+      "file": "assets/img/process-factory.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 149145,
+      "alt": "Production floor of a textile factory with rows of looms and workers",
+      "caption": "Stage 02–03: capability checks and negotiation, seen on the factory floor.",
+      "usedOn": [
+        "index.html",
+        "insights.html",
+        "process.html",
+        "sourcing-agent-vs-trading-company.html",
+        "verify-chinese-supplier-before-you-pay.html"
+      ],
+      "source": "https://www.pexels.com/photo/18293962/",
+      "sourceImage": "https://images.pexels.com/photos/18293962/pexels-photo-18293962.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Shamsuddin Habib 427046423"
+    },
+    "process-qc": {
+      "file": "assets/img/process-qc.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 110347,
+      "alt": "Two warehouse staff reviewing a checklist on a clipboard during a quality inspection",
+      "caption": "Stage 05: production follow-up and pre-shipment inspection against the approved sample.",
+      "usedOn": [
+        "index.html",
+        "insights.html",
+        "pre-shipment-inspection-checklist.html",
+        "process.html",
+        "services.html"
+      ],
+      "source": "https://www.pexels.com/photo/13804490/",
+      "sourceImage": "https://images.pexels.com/photos/13804490/pexels-photo-13804490.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "process-shipping": {
+      "file": "assets/img/process-shipping.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 156416,
+      "alt": "Long warehouse aisle with pallet racking and a forklift moving goods",
+      "caption": "Stage 06: consolidation, document checks and freight handover.",
+      "usedOn": [
+        "how-to-import-from-china.html",
+        "incoterms-explained-for-buyers.html",
+        "insights.html",
+        "process.html"
+      ],
+      "source": "https://www.pexels.com/photo/36398150/",
+      "sourceImage": "https://images.pexels.com/photos/36398150/pexels-photo-36398150.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Willians Huerta 2157111846"
+    },
+    "case-drinkware": {
+      "file": "assets/img/case-drinkware.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 80972,
+      "alt": "Plain white stainless-steel insulated bottle standing on a textured surface",
+      "caption": "Scenario: private-label drinkware sourced from a stainless-steel bottle factory.",
+      "usedOn": [
+        "index.html",
+        "services.html"
+      ],
+      "source": "https://www.pexels.com/photo/5274793/",
+      "sourceImage": "https://images.pexels.com/photos/5274793/pexels-photo-5274793.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "case-bags": {
+      "file": "assets/img/case-bags.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 36124,
+      "alt": "A hand holding a natural canvas tote bag with blue handles against a white wall",
+      "caption": "Scenario: custom canvas tote bags matched to the right print method and MOQ.",
+      "usedOn": [
+        "index.html",
+        "insights.html",
+        "low-moq-sourcing-from-china.html",
+        "services.html"
+      ],
+      "source": "https://www.pexels.com/photo/8490301/",
+      "sourceImage": "https://images.pexels.com/photos/8490301/pexels-photo-8490301.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Pnw Prod"
+    },
+    "case-packaging": {
+      "file": "assets/img/case-packaging.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 33413,
+      "alt": "Unbranded white cosmetic pump bottles and jars on pedestals against a pastel background",
+      "caption": "Scenario: ODM packaging components for a skincare line’s first production run.",
+      "usedOn": [
+        "china-sourcing-agent-fees.html",
+        "index.html",
+        "insights.html",
+        "services.html"
+      ],
+      "source": "https://www.pexels.com/photo/27544682/",
+      "sourceImage": "https://images.pexels.com/photos/27544682/pexels-photo-27544682/free-photo-of-cosmetic-products-on-a-pink-background.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels"
+    },
+    "process-search": {
+      "file": "assets/img/process-search.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 124240,
+      "alt": "Fanned-out colour swatch fan beside fabric samples used to compare product materials",
+      "caption": "Stage 02: comparing product options, materials and supplier capability.",
+      "source": "https://www.pexels.com/photo/259756/",
+      "sourceImage": "https://images.pexels.com/photos/259756/pexels-photo-259756.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "usedOn": [
+        "index.html",
+        "insights.html",
+        "process.html",
+        "verify-chinese-supplier-before-you-pay.html"
+      ]
+    },
+    "process-sample": {
+      "file": "assets/img/process-sample.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 75541,
+      "alt": "Two colleagues reviewing a prototype at a workbench with tools on a pegboard behind them",
+      "caption": "Stage 04: samples are checked against the agreed specification before approval.",
+      "source": "https://www.pexels.com/photo/3912369/",
+      "sourceImage": "https://images.pexels.com/photos/3912369/pexels-photo-3912369.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "usedOn": [
+        "how-to-import-from-china.html",
+        "oem-odm-sourcing-guide.html",
+        "process.html"
+      ]
+    },
+    "consulting": {
+      "file": "assets/img/consulting.jpg",
+      "width": 900,
+      "height": 675,
+      "bytes": 82307,
+      "alt": "Team reviewing documents and a laptop around a meeting table in a bright office",
+      "caption": "A second opinion before you commit: quotes, samples and sourcing plans reviewed together.",
+      "source": "https://www.pexels.com/photo/1367274/",
+      "sourceImage": "https://images.pexels.com/photos/1367274/pexels-photo-1367274.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Rebrand Cities",
+      "usedOn": [
+        "consulting.html",
+        "process.html",
+        "sourcing-agent-vs-trading-company.html"
+      ]
+    },
+    "about-team": {
+      "file": "assets/img/about-team.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 141917,
+      "alt": "Factory workers in hairnets sorting folded garments on a production line",
+      "caption": "Inside the work: factories, samples and shipments we stay close to.",
+      "source": "https://www.pexels.com/photo/31031139/",
+      "sourceImage": "https://images.pexels.com/photos/31031139/pexels-photo-31031139.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "usedOn": [
+        "about.html"
+      ]
+    },
+    "about-bridge": {
+      "file": "assets/img/about-bridge.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 156236,
+      "alt": "Cable-stayed bridge over a river at golden hour with a city skyline behind",
+      "caption": "Why the name is not decoration: a bridge carries weight and stays open to inspection.",
+      "source": "https://www.pexels.com/photo/12387466/",
+      "sourceImage": "https://images.pexels.com/photos/12387466/pexels-photo-12387466.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels / Quang Nguyen Vinh",
+      "usedOn": [
+        "about.html"
+      ]
+    },
+    "pricing-desk": {
+      "file": "assets/img/pricing-desk.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 60582,
+      "alt": "Calculator resting on printed spreadsheets and financial charts",
+      "caption": "Open-book pricing: every fee is shown as a separate line, never a hidden margin.",
+      "source": "https://www.pexels.com/photo/7688365/",
+      "sourceImage": "https://images.pexels.com/photos/7688365/pexels-photo-7688365.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "usedOn": [
+        "china-sourcing-agent-fees.html",
+        "pricing.html"
+      ]
+    },
+    "contact-desk": {
+      "file": "assets/img/contact-desk.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 98274,
+      "alt": "Open laptop on a wooden desk surrounded by plants and sticky notes",
+      "caption": "Tell us what you need to buy. We usually reply within one business day.",
+      "source": "https://www.pexels.com/photo/7888648/",
+      "sourceImage": "https://images.pexels.com/photos/7888648/pexels-photo-7888648.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "credit": "Pexels",
+      "usedOn": [
+        "contact.html"
+      ]
+    },
+    "client-1": {
+      "file": "assets/img/client-1.jpg",
+      "width": 480,
+      "height": 480,
+      "bytes": 23329,
+      "alt": "Portrait of Hannah M., founder of an outdoor drinkware brand",
+      "caption": "Sample client portrait used with the illustrative testimonial for layout.",
+      "credit": "Pexels",
+      "source": "https://www.pexels.com/photo/2381069/",
+      "sourceImage": "https://images.pexels.com/photos/2381069/pexels-photo-2381069.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "usedOn": [
+        "index.html"
+      ],
+      "sample": true
+    },
+    "client-2": {
+      "file": "assets/img/client-2.jpg",
+      "width": 480,
+      "height": 480,
+      "bytes": 18731,
+      "alt": "Portrait of Daniel K., a buyer at an independent retail group",
+      "caption": "Sample client portrait used with the illustrative testimonial for layout.",
+      "credit": "Pexels",
+      "source": "https://www.pexels.com/photo/12311518/",
+      "sourceImage": "https://images.pexels.com/photos/12311518/pexels-photo-12311518.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "usedOn": [
+        "index.html"
+      ],
+      "sample": true
+    },
+    "client-3": {
+      "file": "assets/img/client-3.jpg",
+      "width": 480,
+      "height": 480,
+      "bytes": 23445,
+      "alt": "Portrait of Sofia R., founder of a skincare brand",
+      "caption": "Sample client portrait used with the illustrative testimonial for layout.",
+      "credit": "Pexels",
+      "source": "https://www.pexels.com/photo/9289991/",
+      "sourceImage": "https://images.pexels.com/photos/9289991/pexels-photo-9289991.jpeg",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "usedOn": [
+        "index.html"
+      ],
+      "sample": true
+    }
+  },
+  "social": {
+    "og-cover": {
+      "file": "assets/img/og-cover.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 107046,
+      "description": "Home — China Bridge Sourcing, zero rebate sourcing agent"
+    },
+    "og-services": {
+      "file": "assets/img/og-services.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 121182,
+      "description": "Sourcing services — China sourcing and procurement"
+    },
+    "og-consulting": {
+      "file": "assets/img/og-consulting.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 105807,
+      "description": "Consulting services — sourcing, import & export process and shipping & transport"
+    },
+    "og-products": {
+      "file": "assets/img/og-products.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 94452,
+      "description": "Products and OEM/ODM — what CBS sources and customizes"
+    },
+    "og-process": {
+      "file": "assets/img/og-process.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 120104,
+      "description": "How it works — six transparent sourcing stages"
+    },
+    "og-pricing": {
+      "file": "assets/img/og-pricing.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 70856,
+      "description": "Pricing — open-book fees from 5%"
+    },
+    "og-about": {
+      "file": "assets/img/og-about.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 126700,
+      "description": "About CBS — an independent buying office in China"
+    },
+    "og-contact": {
+      "file": "assets/img/og-contact.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 86364,
+      "description": "Contact — talk to the CBS sourcing desk at China Bridge Sourcing"
+    },
+    "og-insights": {
+      "file": "assets/img/og-insights.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 64436,
+      "description": "Insights — plain guides for buying from China"
+    },
+    "og-fees": {
+      "file": "assets/img/og-fees.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 56287,
+      "description": "Guide — what a China sourcing agent really costs"
+    },
+    "og-trading": {
+      "file": "assets/img/og-trading.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 160412,
+      "description": "Guide — sourcing agent vs trading company"
+    },
+    "og-oem": {
+      "file": "assets/img/og-oem.jpg",
+      "width": 1200,
+      "height": 630,
+      "bytes": 93860,
+      "description": "Guide — OEM vs ODM in China"
+    }
+  }
+}

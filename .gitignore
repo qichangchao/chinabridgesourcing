@@ -1,0 +1,6 @@
+versions/
+_work/
+.DS_Store
+Thumbs.db
+.qoder-input-images/
+.qwenwork-media-result-*.json

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="China Bridge Sourcing mark">
+  <rect width="48" height="48" rx="12" fill="#1C6B5B"/>
+  <path d="M9 33.5h30" stroke="#F4EFE5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M11 32.5c0-11.5 26-11.5 26 0" fill="none" stroke="#F4EFE5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 24.8v7.7M30 24.8v7.7" stroke="#F4EFE5" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="24" cy="11.5" r="3.2" fill="#F15A3A"/>
+</svg>

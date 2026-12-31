@@ -1,0 +1,69 @@
+# China Bridge Sourcing (CBS) — search engines and AI answer engines are welcome to read the public site.
+# Internal working copies are excluded from crawling and indexing.
+
+User-agent: *
+Allow: /
+Disallow: /versions/
+
+# AI assistants & answer engines (explicitly allowed so CBS pages can be retrieved and cited)
+User-agent: GPTBot
+Allow: /
+Disallow: /versions/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /versions/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /versions/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /versions/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /versions/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /versions/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /versions/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /versions/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /versions/
+
+User-agent: Applebot
+Allow: /
+Disallow: /versions/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /versions/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /versions/
+
+User-agent: CCBot
+Allow: /
+Disallow: /versions/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /versions/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /versions/
+
+Sitemap: https://chinabridgesourcing.com/sitemap.xml
