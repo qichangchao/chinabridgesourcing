@@ -151,7 +151,7 @@ def render_post(p, template, slots):
     toc_html = '\n'.join(f'          <li><a href="{item.split("|")[-1]}">{item.split("|")[0]}</a></li>' for item in toc)
 
     # JSON-LD
-    page_url = SITE + slug
+    page_url = SITE + p['slug']
     body_imgs = []
     for k in re.findall(r'assets/img/([a-z0-9\-]+)\.jpg', p['_body']):
         if k not in body_imgs and k in slots:
@@ -177,7 +177,7 @@ def render_post(p, template, slots):
     graph.append(bp)
     graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE},
-        {'@type': 'ListItem', 'position': 2, 'name': 'Insights', 'item': SITE + 'insights.html'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Insights', 'item': SITE + 'insights'},
         {'@type': 'ListItem', 'position': 3, 'name': p.get('breadcrumb') or p.get('category') or title, 'item': page_url},
     ]})
     faqs = p.get('faq') or []
@@ -202,7 +202,7 @@ def render_post(p, template, slots):
         '{{OG_DESCRIPTION}}': p.get('og_description') or desc, '{{OG_IMAGE}}': og_image, '{{OG_IMAGE_ALT}}': og_alt,
         '{{JSONLD}}': jsonld, '{{BREADCRUMB}}': p.get('breadcrumb') or p.get('category') or title, '{{CATEGORY}}': p.get('category', 'Sourcing'),
         '{{H1}}': title, '{{LEAD}}': lead, '{{AUTHOR}}': author, '{{UPDATED_DISPLAY}}': fmt_date(updated), '{{READ_TIME}}': str(read_time),
-        '{{COVER}}': cover, '{{TOC}}': toc_html, '{{TOC_CTA_URL}}': p.get('toc_cta_url') or 'pricing.html',
+        '{{COVER}}': cover, '{{TOC}}': toc_html, '{{TOC_CTA_URL}}': re.sub(r'\.html(?=#|$)', '', p.get('toc_cta_url') or 'pricing.html'),
         '{{TOC_CTA_TEXT}}': p.get('toc_cta_text') or 'See CBS pricing', '{{BODY}}': p['_body'],
     }
     for k, v in repl.items():
@@ -217,7 +217,7 @@ def card_html(p):
     hero = os.path.basename(p['_image_rel'])[:-4]
     slot = p.get('_slot', {})
     w = slot.get('width', p['_image_w']); h = slot.get('height', p['_image_h'])
-    return f'''      <a class="insight-card insight-card--media" href="{p['slug']}.html" data-category="{p.get('category_key') or 'general'}" data-reveal>
+    return f'''      <a class="insight-card insight-card--media" href="{p['slug']}" data-category="{p.get('category_key') or 'general'}" data-reveal>
         <figure class="insight-card__media"><img src="{p['_image_rel']}" width="{w}" height="{h}" alt="{p['_image_alt']}" loading="lazy" decoding="async"></figure>
         <div class="insight-card__body">
           <div class="insight-card__meta"><span class="tag">{p.get('category', 'Guide')}</span><span>{p.get('read_time', '5')} min read</span></div>
@@ -254,18 +254,18 @@ def rebuild_insights(posts, slots):
     # JSON-LD: ItemList + image objects
     m = re.search(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', s, flags=re.S)
     data = json.loads(m.group(2)); graph = data['@graph']
-    graph[:] = [n for n in graph if not (n.get('@type') == 'ImageObject' and str(n.get('@id', '')).split('/')[-1].startswith('insights.html#img-'))]
+    graph[:] = [n for n in graph if not (n.get('@type') == 'ImageObject' and re.match(r'insights(?:\.html)?#img-', str(n.get('@id', '')).split('/')[-1]))]
     page = next(n for n in graph if n.get('@type') == 'CollectionPage')
     page['mainEntity'] = {'@type': 'ItemList', 'itemListElement': [
-        {'@type': 'ListItem', 'position': i + 1, 'url': f"{SITE}{p['slug']}.html", 'name': p['title']} for i, p in enumerate(posts)]}
+        {'@type': 'ListItem', 'position': i + 1, 'url': f"{SITE}{p['slug']}", 'name': p['title']} for i, p in enumerate(posts)]}
     page['dateModified'] = max((p.get('updated') or p.get('date') or '') for p in posts) if posts else datetime.date.today().isoformat()
     refs = []
     for k in dict.fromkeys([os.path.basename(p['_image_rel'])[:-4] for p in posts]):
         if k in slots:
-            graph.append(image_object(SITE + 'insights.html', k, slots[k])); refs.append({'@id': f'{SITE}insights.html#img-{k}'})
-    og = next((n for n in graph if n.get('@id') == SITE + 'insights.html#ogimage'), None)
+            graph.append(image_object(SITE + 'insights', k, slots[k])); refs.append({'@id': f'{SITE}insights#img-{k}'})
+    og = next((n for n in graph if n.get('@id') == SITE + 'insights#ogimage'), None)
     if refs:
-        page['image'] = refs + ([{'@id': SITE + 'insights.html#ogimage'}] if og else [])
+        page['image'] = refs + ([{'@id': SITE + 'insights#ogimage'}] if og else [])
         page['primaryImageOfPage'] = refs[0]
     body = json.dumps(data, ensure_ascii=False, indent=2)
     s = s[:m.start()] + m.group(1).rstrip() + '\n' + body + '\n' + m.group(3).lstrip() + s[m.end():]

@@ -6,11 +6,11 @@
 
 检查内容：
   1. 每个 HTML 的 JSON-LD 能否解析、@id / url / contentUrl 是否为绝对地址
-  2. canonical、og:url 是否指向 https://chinabridgesourcing.com/ 的对应页面
+  2. canonical、og:url 是否指向 https://chinabridgesourcing.com/ 的无 .html 后缀正式地址
   3. og:image / twitter:image 是否为绝对地址且文件存在
   4. 每页只有一个 h1
-  5. 站内链接（页面、锚点 #id）、图片、CSS、JS 引用的文件是否存在
-  6. sitemap.xml 是否覆盖所有可收录页面；robots.txt 是否含 Sitemap 和 AI 爬虫 Allow
+  5. 站内链接（无后缀页面地址、锚点 #id）、图片、CSS、JS 引用的文件是否存在
+  6. sitemap.xml 是否覆盖所有可收录页面（无 .html 后缀）；robots.txt 是否含 Sitemap 和 AI 爬虫 Allow
   7. 全站不应出现的字样（Upwork、个人姓名）
 """
 import glob, json, os, re, sys
@@ -37,6 +37,11 @@ for f in html_files:
     t = open(f, encoding='utf-8').read()
     ids_by_page[f] = set(re.findall(r'\bid="([^"]+)"', t))
 ids_by_page[''] = ids_by_page.get('index.html', set())
+# Cloudflare Pages clean URLs: /services -> services.html, / -> index.html
+CLEAN = {'': 'index.html', 'index': 'index.html'}
+for f in html_files:
+    if f != 'index.html':
+        CLEAN[f[:-5]] = f
 
 for f in html_files:
     t = open(f, encoding='utf-8').read()
@@ -47,13 +52,13 @@ for f in html_files:
         errors.append(f'{f}: expected 1 <h1>, found {n_h1}')
     # canonical / og:url
     m = re.search(r'<link rel="canonical" href="([^"]+)">', t)
-    expect = BASE + ('' if f == 'index.html' else f)
+    expect = BASE + ('' if f == 'index.html' else f[:-5])
     if not m:
         errors.append(f'{f}: missing canonical')
-    elif m.group(1) != expect:
+    elif not is_404 and m.group(1) != expect:
         errors.append(f'{f}: canonical={m.group(1)} expected {expect}')
     m = re.search(r'<meta property="og:url" content="([^"]+)">', t)
-    if m and m.group(1) != expect:
+    if m and not is_404 and m.group(1) != expect:
         errors.append(f'{f}: og:url={m.group(1)} expected {expect}')
     for prop, attr in (('og:image', 'property'), ('twitter:image', 'name')):
         m = re.search(rf'<meta {attr}="{prop}" content="([^"]+)">', t)
@@ -96,12 +101,17 @@ for f in html_files:
                 if 'skip' not in href and href[1:] not in ids_by_page[f]:
                     pass
             continue
+        raw = href
         page, _, frag = href.partition('#')
         page = page.split('?')[0]
+        dotted = raw.startswith('./')
+        page = page[2:] if page.startswith('./') else page
         if not page:
-            target = f
-        elif page in ids_by_page:
-            target = page
+            target = 'index.html' if dotted else f
+        elif page in CLEAN:
+            target = CLEAN[page]
+        elif page.rstrip('/') in CLEAN and '/' not in page.strip('/'):
+            target = CLEAN[page.rstrip('/')]
         elif os.path.exists(page):
             target = None
         else:
@@ -119,17 +129,21 @@ else:
     for f in html_files:
         if f == '404.html':
             continue
-        u = BASE + ('' if f == 'index.html' else f)
+        u = BASE + ('' if f == 'index.html' else f[:-5])
         if u not in locs:
             errors.append(f'sitemap.xml missing {u}')
-    if BASE + '404.html' in locs:
-        errors.append('sitemap.xml should not list 404.html')
     for u in locs:
-        p = u[len(BASE):] if u.startswith(BASE) else None
-        if p is None or (p and not os.path.exists(p or 'index.html')):
-            errors.append(f'sitemap.xml invalid loc {u}')
-    if '404.html' in locs or 'versions/' in sm:
-        errors.append('sitemap.xml lists 404 or versions')
+        if not u.startswith(BASE):
+            errors.append(f'sitemap.xml invalid loc {u}'); continue
+        slug = u[len(BASE):].strip('/')
+        if slug.endswith('.html') or slug == '404' or slug.startswith('versions'):
+            errors.append(f'sitemap.xml should use clean URL: {u}')
+        elif slug == '':
+            pass
+        elif os.path.exists(slug + '.html') or os.path.exists(slug):
+            pass
+        else:
+            errors.append(f'sitemap.xml loc points to missing page: {u}')
 
 # robots
 if not os.path.exists('robots.txt'):
@@ -145,9 +159,14 @@ else:
 # llms.txt page targets exist
 if os.path.exists('llms.txt'):
     lt = open('llms.txt', encoding='utf-8').read()
-    for u in set(re.findall(r'https://chinabridgesourcing\.com/([a-z0-9./-]*\.html)', lt)):
-        if not os.path.exists(u):
-            errors.append(f'llms.txt references missing page {u}')
+    for m in re.finditer(r'https://chinabridgesourcing\.com/([a-z0-9./-]*?)(#[a-z0-9-]+)?(?=[)\s]|$)', lt):
+        slug = m.group(1).strip('/')
+        if slug == '' or slug.startswith('assets/'):
+            continue
+        if slug.endswith('.html') or slug in ('404',) or slug.startswith('versions'):
+            errors.append(f'llms.txt should use clean URL: {slug}')
+        elif slug not in CLEAN:
+            errors.append(f'llms.txt references missing page {slug}')
 
 # forbidden strings
 bad_words = ['Upwork', 'Stephen Qi']

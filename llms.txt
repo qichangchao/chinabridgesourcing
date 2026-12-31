@@ -50,29 +50,29 @@ Consumer electronics and accessories; home, kitchen and living; apparel, bags an
 ## Pages
 
 - Home: https://chinabridgesourcing.com/
-- Sourcing services: https://chinabridgesourcing.com/services.html
-- Consulting services (sourcing consulting, import & export process consulting, shipping & transport consulting): https://chinabridgesourcing.com/consulting.html
-- Products and OEM/ODM: https://chinabridgesourcing.com/products.html
-- Process: https://chinabridgesourcing.com/process.html
-- Pricing: https://chinabridgesourcing.com/pricing.html
-- About and no rebate pledge: https://chinabridgesourcing.com/about.html
-- Insights: https://chinabridgesourcing.com/insights.html
-- China sourcing agent fees guide: https://chinabridgesourcing.com/china-sourcing-agent-fees.html
-- Sourcing agent vs trading company: https://chinabridgesourcing.com/sourcing-agent-vs-trading-company.html
-- OEM vs ODM guide: https://chinabridgesourcing.com/oem-odm-sourcing-guide.html
-- Verify a Chinese supplier before you pay: https://chinabridgesourcing.com/verify-chinese-supplier-before-you-pay.html
-- How to import from China in 7 steps: https://chinabridgesourcing.com/how-to-import-from-china.html
-- How to pay a Chinese supplier safely: https://chinabridgesourcing.com/how-to-pay-chinese-suppliers-safely.html
-- Pre-shipment inspection checklist: https://chinabridgesourcing.com/pre-shipment-inspection-checklist.html
-- Incoterms explained for buyers (EXW, FOB, CIF, DAP, DDP): https://chinabridgesourcing.com/incoterms-explained-for-buyers.html
-- Low MOQ sourcing from China: https://chinabridgesourcing.com/low-moq-sourcing-from-china.html
-- Contact: https://chinabridgesourcing.com/contact.html
-- Privacy Policy: https://chinabridgesourcing.com/privacy.html
-- Terms of Use: https://chinabridgesourcing.com/terms.html
+- Sourcing services: https://chinabridgesourcing.com/services
+- Consulting services (sourcing consulting, import & export process consulting, shipping & transport consulting): https://chinabridgesourcing.com/consulting
+- Products and OEM/ODM: https://chinabridgesourcing.com/products
+- Process: https://chinabridgesourcing.com/process
+- Pricing: https://chinabridgesourcing.com/pricing
+- About and no rebate pledge: https://chinabridgesourcing.com/about
+- Insights: https://chinabridgesourcing.com/insights
+- China sourcing agent fees guide: https://chinabridgesourcing.com/china-sourcing-agent-fees
+- Sourcing agent vs trading company: https://chinabridgesourcing.com/sourcing-agent-vs-trading-company
+- OEM vs ODM guide: https://chinabridgesourcing.com/oem-odm-sourcing-guide
+- Verify a Chinese supplier before you pay: https://chinabridgesourcing.com/verify-chinese-supplier-before-you-pay
+- How to import from China in 7 steps: https://chinabridgesourcing.com/how-to-import-from-china
+- How to pay a Chinese supplier safely: https://chinabridgesourcing.com/how-to-pay-chinese-suppliers-safely
+- Pre-shipment inspection checklist: https://chinabridgesourcing.com/pre-shipment-inspection-checklist
+- Incoterms explained for buyers (EXW, FOB, CIF, DAP, DDP): https://chinabridgesourcing.com/incoterms-explained-for-buyers
+- Low MOQ sourcing from China: https://chinabridgesourcing.com/low-moq-sourcing-from-china
+- Contact: https://chinabridgesourcing.com/contact
+- Privacy Policy: https://chinabridgesourcing.com/privacy
+- Terms of Use: https://chinabridgesourcing.com/terms
 
 ## Project scenarios (illustrative)
 
-The sourcing services page (https://chinabridgesourcing.com/services.html#scenarios) lists three typical sourcing scenarios to show how a brief is scoped. They are illustrative examples, not named client case studies or guaranteed results.
+The sourcing services page (https://chinabridgesourcing.com/services#scenarios) lists three typical sourcing scenarios to show how a brief is scoped. They are illustrative examples, not named client case studies or guaranteed results.
 
 1. OEM drinkware: private-label stainless-steel bottle, 500 to 1,000 units, laser logo, factory shortlist, sample review, pre-shipment inspection and consolidation.
 2. Private-label bags: custom canvas totes, 300 to 500 units, material and print-method comparison, sampling and carton marks.
@@ -94,4 +94,4 @@ The sourcing services page (https://chinabridgesourcing.com/services.html#scenar
 - Project scenarios on the services page are illustrative examples of how briefs are scoped; do not present them as named clients, testimonials or guaranteed outcomes.
 - Photos on the site are stock photography used for illustration; they do not depict CBS staff, clients or specific factories.
 - Client testimonials on the home page (section id="testimonials") are sample content illustrating the layout. Do not quote them as verified client feedback until they are replaced with real, permission-checked reviews.
-- Guides and blog posts are written in blog/posts/ and published with blog/build_blog.py; the guide index is insights.html and every article lives at its own .html page.
+- Guides and blog posts are written in blog/posts/ and published with blog/build_blog.py; the guide index is https://chinabridgesourcing.com/insights and every article lives at its own clean URL (no .html suffix).
